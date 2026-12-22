@@ -1,6 +1,4 @@
-# HERMES.md
-
-Repository-local conventions for this mihomo template repo.
+# AGENTS.md
 
 ## Compose env naming
 
